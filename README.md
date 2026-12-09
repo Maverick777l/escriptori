@@ -69,9 +69,50 @@ S'obre una pestanya nova amb l'escriptori.<br>**No cal cap contrasenya.**
 | 🎨 | **Blender** per modelar, animar i renderitzar en 3D, fent servir tots els nuclis del processador. |
 | 🌐 | **Google Chrome**, preparat per funcionar al núvol i com a navegador per defecte. |
 | 📁 | **Accessos directes** a l'escriptori: Blender, Chrome, Konsole (terminal), Dolphin (fitxers) i la carpeta **Projectes**. |
-| 📋 | **Copiar i enganxar** entre el teu ordinador i l'escriptori, i resolució que s'adapta a la finestra. |
+| 🔊 | **So**: el que soni a l'escriptori (vídeos, música, Blender) se sent pels altaveus o auriculars del teu ordinador. |
+| 🎤 | **Micròfon**: els programes de l'escriptori poden fer servir el micròfon del teu ordinador. |
+| 📷 | **Càmera**: la càmera web del teu ordinador apareix dins de l'escriptori com una càmera de veritat (Chrome, Kamoso, VLC...). |
+| ⛶ | **Pantalla completa** amb un clic, i l'escriptori **s'adapta sol** a la mida de la finestra. Les finestres s'obren **maximitzades**. |
+| 📋 | **Copiar i enganxar** entre el teu ordinador i l'escriptori, també imatges. |
+| 📂 | **Pujar i descarregar fitxers** entre el teu ordinador i l'escriptori, des del menú lateral. |
+| 🎮 | **Comandaments de joc** i **teclat en pantalla** per a pantalles tàctils. |
+| 🧰 | **Programes**: VLC (vídeo i música), Kamoso (càmera), Gwenview (fotos), Okular (PDF), Kate (text), Ark (zip), Calculadora i captures de pantalla. |
 | 🔄 | **Vigilant automàtic**: si l'escriptori es penja, es torna a engegar sol en menys d'un minut i mig. |
 | 🔒 | **Només per a tu**: cada persona té el seu propi escriptori, separat de tots els altres. |
+
+---
+
+## 🔊 So, micròfon i càmera
+
+Funcionen com en un ordinador normal. Només cal que el navegador et doni permís:
+
+1. **So** 🔊: sona sol. Si no sents res, fes un clic a l'escriptori (els navegadors no deixen sonar res fins que hi fas clic) i comprova el volum.
+2. **Micròfon** 🎤 i **càmera** 📷: quan un programa de l'escriptori els vulgui fer servir, el navegador et preguntarà **«Permetre?»** → prem **Permetre**.
+3. També els pots engegar o apagar quan vulguis des del **menú lateral** (botó de la dreta o `Ctrl` + `Shift` + `M`).
+
+> [!TIP]
+> Per provar la càmera, obre **Kamoso** a l'escriptori. Per provar el micròfon, obre el **Control de volum** i parla: la barra es mourà.
+
+<details>
+<summary><b>He dit «Bloquejar» sense voler</b></summary>
+<br>
+
+Prem el **cadenat** 🔒 al costat de l'adreça, a dalt del navegador, posa **Càmera** i **Micròfon** a **Permetre** i torna a carregar la pàgina.
+
+</details>
+
+---
+
+## ⛶ Pantalla gran
+
+| Vull... | Com |
+| :--- | :--- |
+| **Pantalla completa** | `Ctrl` + `Shift` + `F`, o el botó de pantalla completa del menú lateral. Per sortir: `Esc`. |
+| **Mode joc** (el ratolí i el teclat es queden dins) | `Ctrl` + `Shift` + `X`. Per sortir: mantén `Esc` 2 segons. |
+| **Obrir el menú lateral** | `Ctrl` + `Shift` + `M`, o el botonet de la dreta. |
+| **Teclat en pantalla** (tauleta o mòbil) | El botó del teclat que surt a la pantalla. |
+
+L'escriptori sempre fa la mida de la pestanya: si fas la finestra més gran o més petita, s'adapta sol.
 
 ---
 
@@ -145,6 +186,16 @@ El primer cop, KDE triga uns segons a arrencar: espera mig minut. Si continua ig
 </details>
 
 <details>
+<summary><b>No se sent res, o no va la càmera o el micròfon</b></summary>
+<br>
+
+- **So**: fes un clic a dins de l'escriptori i mira que el botó de l'altaveu del menú lateral (`Ctrl` + `Shift` + `M`) estigui encès.
+- **Càmera o micròfon**: mira que el navegador tingui permís (el **cadenat** 🔒 al costat de l'adreça) i que cap altre programa del teu ordinador (Meet, Teams...) els estigui fent servir.
+- Si el programa ja estava obert abans de donar permís, tanca'l i torna'l a obrir.
+
+</details>
+
+<details>
 <summary><b>El teclat escriu símbols estranys</b></summary>
 <br>
 
@@ -177,9 +228,8 @@ L'escriptori no té targeta gràfica: Blender ho calcula tot amb el processador.
 <br>
 
 ```bash
-cat /tmp/vnc.log          # arrencada de l'escriptori
-tail -n 50 ~/.vnc/*.log   # registre de l'escriptori
-cat /tmp/vigilant.log     # reinicis automàtics
+tail -n 50 /tmp/escriptori.log   # registre de l'escriptori
+cat /tmp/vigilant.log            # reinicis automàtics
 ```
 
 </details>
